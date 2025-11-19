@@ -48,7 +48,7 @@
     "packaging": "jar"
   },
   "devDependencies": {
-    "generator-jhipster": "8.9.0",
+    "generator-jhipster": "8.11.0",
     "prettier": "3.4.2",
     "prettier-plugin-java": "2.6.7",
     "prettier-plugin-packagejson": "2.5.8"
